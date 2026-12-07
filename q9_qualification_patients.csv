@@ -1,0 +1,147 @@
+patient_index,nb_marqueurs_extremes,max_abs_z,variables_concernees,covid_positif,niveau_admission,Qualification
+8,1,3.331,mean_corpuscular_hemoglobin_concentration_mchc,0,2,Cas clinique sévère plausible
+110,2,6.5,"neutrophils, urine_ph",0,3,Cas clinique sévère plausible
+127,1,6.0,urine_ph,0,1,Profil atypique modéré (à surveiller)
+153,1,3.764,lymphocytes,0,0,Profil atypique modéré (à surveiller)
+196,1,3.247,monocytes,0,0,Profil atypique modéré (à surveiller)
+202,1,4.455,leukocytes,0,0,Profil atypique modéré (à surveiller)
+226,1,3.713,mean_platelet_volume,0,0,Profil atypique modéré (à surveiller)
+294,1,5.0,urine_ph,0,0,Profil atypique modéré (à surveiller)
+330,1,7.0,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+334,1,7.0,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+385,1,3.07,serum_glucose,0,0,Profil atypique modéré (à surveiller)
+412,4,5.946,"leukocytes, proteina_c_reativa_mg_dl, creatinine, urine_ph",0,3,Cas clinique sévère plausible
+443,1,6.918,eosinophils,0,0,Anomalie isolée à vérifier (artefact/saisie)
+454,1,5.0,urine_ph,0,0,Profil atypique modéré (à surveiller)
+543,1,3.496,direct_bilirubin,0,2,Cas clinique sévère plausible
+568,1,3.061,alkaline_phosphatase,1,0,Profil atypique modéré (à surveiller)
+570,2,3.505,"basophils, eosinophils",0,0,Profil atypique modéré (à surveiller)
+640,1,5.0,urine_ph,0,0,Profil atypique modéré (à surveiller)
+663,1,4.664,basophils,0,0,Profil atypique modéré (à surveiller)
+674,2,4.706,"aspartate_transaminase, relationship_patient_normal",0,0,Profil atypique modéré (à surveiller)
+693,1,3.66,indirect_bilirubin,0,0,Profil atypique modéré (à surveiller)
+732,1,7.0,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+786,1,3.126,eosinophils,0,0,Profil atypique modéré (à surveiller)
+788,1,6.5,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+876,1,3.779,leukocytes,0,0,Profil atypique modéré (à surveiller)
+928,1,3.069,international_normalized_ratio_inr,0,2,Cas clinique sévère plausible
+937,1,5.5,urine_ph,0,0,Profil atypique modéré (à surveiller)
+991,1,4.221,eosinophils,0,0,Profil atypique modéré (à surveiller)
+1039,1,5.499,proteina_c_reativa_mg_dl,0,2,Cas clinique sévère plausible
+1087,1,5.0,urine_ph,0,0,Profil atypique modéré (à surveiller)
+1142,1,7.0,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+1221,1,8.351,eosinophils,0,0,Anomalie isolée à vérifier (artefact/saisie)
+1331,1,6.0,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+1338,1,7.0,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+1382,1,3.716,eosinophils,0,0,Profil atypique modéré (à surveiller)
+1383,1,7.0,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+1415,1,6.0,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+1517,1,6.0,urine_ph,1,0,Anomalie isolée à vérifier (artefact/saisie)
+1531,1,5.0,urine_ph,0,1,Profil atypique modéré (à surveiller)
+1560,1,3.926,eosinophils,0,0,Profil atypique modéré (à surveiller)
+1610,1,7.5,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+1674,1,7.216,creatine_phosphokinase_cpk,0,0,Anomalie isolée à vérifier (artefact/saisie)
+1710,2,6.615,"total_bilirubin, indirect_bilirubin",0,0,Profil atypique modéré (à surveiller)
+1729,2,6.0,"leukocytes, urine_ph",0,0,Profil atypique modéré (à surveiller)
+1810,1,6.5,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+1860,1,5.0,urine_ph,0,0,Profil atypique modéré (à surveiller)
+1892,1,5.395,alanine_transaminase,0,0,Profil atypique modéré (à surveiller)
+1987,1,4.507,monocytes,0,0,Profil atypique modéré (à surveiller)
+2086,1,5.0,urine_ph,0,0,Profil atypique modéré (à surveiller)
+2126,1,7.5,urine_ph,0,2,Cas clinique sévère plausible
+2144,4,4.175,"urea, potassium, gamma_glutamyltransferase, po2_venous_blood_gas_analysis",0,2,Cas clinique sévère plausible
+2208,1,5.0,urine_ph,0,0,Profil atypique modéré (à surveiller)
+2497,1,7.0,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+2558,3,5.5,"mean_corpuscular_hemoglobin_mch, mean_corpuscular_volume_mcv, urine_ph",0,0,Cas clinique sévère plausible
+2579,2,5.0,"monocytes, urine_ph",0,0,Profil atypique modéré (à surveiller)
+2623,1,6.0,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+2625,1,5.0,urine_ph,0,0,Profil atypique modéré (à surveiller)
+2677,3,5.0,"mean_corpuscular_hemoglobin_mch, mean_corpuscular_volume_mcv, urine_ph",0,0,Cas clinique sévère plausible
+2708,1,6.5,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+2803,1,7.5,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+3001,1,7.006,serum_glucose,0,2,Cas clinique sévère plausible
+3184,1,3.483,monocytes,1,0,Profil atypique modéré (à surveiller)
+3294,1,6.982,red_blood_cell_distribution_width_rdw,0,0,Anomalie isolée à vérifier (artefact/saisie)
+3299,1,6.5,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+3340,1,5.0,urine_ph,0,0,Profil atypique modéré (à surveiller)
+3411,1,3.532,red_blood_cell_distribution_width_rdw,0,0,Profil atypique modéré (à surveiller)
+3432,1,3.505,eosinophils,0,0,Profil atypique modéré (à surveiller)
+3522,1,5.0,urine_ph,0,0,Profil atypique modéré (à surveiller)
+3561,3,5.0,"total_bilirubin, indirect_bilirubin, urine_ph",0,0,Cas clinique sévère plausible
+3598,3,4.528,"hematocrit, hemoglobin, sodium",0,2,Cas clinique sévère plausible
+3601,1,8.0,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+3655,1,6.0,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+3676,5,8.027,"leukocytes, urea, proteina_c_reativa_mg_dl, creatinine",0,2,Cas clinique sévère plausible
+3818,1,3.51,proteina_c_reativa_mg_dl,1,3,Cas clinique sévère plausible
+3913,4,6.0,"hematocrit, hemoglobin, red_blood_cells, urine_ph",0,1,Cas clinique sévère plausible
+3950,1,5.0,urine_ph,0,0,Profil atypique modéré (à surveiller)
+4042,2,7.0,"serum_glucose, urine_ph",0,0,Profil atypique modéré (à surveiller)
+4078,1,3.442,basophils,0,0,Profil atypique modéré (à surveiller)
+4114,1,6.0,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+4230,2,4.593,"proteina_c_reativa_mg_dl, rods",0,2,Cas clinique sévère plausible
+4243,1,7.37,international_normalized_ratio_inr,0,0,Anomalie isolée à vérifier (artefact/saisie)
+4293,2,3.167,"mean_corpuscular_hemoglobin_mch, mean_corpuscular_volume_mcv",0,0,Profil atypique modéré (à surveiller)
+4313,1,3.019,sodium,0,0,Profil atypique modéré (à surveiller)
+4364,1,6.0,urine_ph,0,1,Profil atypique modéré (à surveiller)
+4424,2,6.0,"leukocytes, urine_ph",0,1,Profil atypique modéré (à surveiller)
+4436,1,6.5,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+4438,1,6.5,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+4459,1,6.0,urine_ph,1,1,Profil atypique modéré (à surveiller)
+4525,1,4.522,leukocytes,0,3,Cas clinique sévère plausible
+4526,3,4.004,"mean_corpuscular_hemoglobin_concentration_mchc, mean_corpuscular_hemoglobin_mch, red_blood_cell_distribution_width_rdw",0,0,Cas clinique sévère plausible
+4533,1,3.002,red_blood_cell_distribution_width_rdw,0,0,Profil atypique modéré (à surveiller)
+4565,2,3.646,"red_blood_cells, red_blood_cell_distribution_width_rdw",0,2,Cas clinique sévère plausible
+4636,1,5.032,proteina_c_reativa_mg_dl,0,3,Cas clinique sévère plausible
+4639,8,11.247,"red_blood_cell_distribution_width_rdw, urea, creatinine, sodium",0,3,Cas clinique sévère plausible
+4737,1,7.0,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+4841,1,6.5,urine_ph,0,0,Anomalie isolée à vérifier (artefact/saisie)
+4863,5,7.0,"alanine_transaminase, aspartate_transaminase, gamma_glutamyltransferase, alkaline_phosphatase",1,2,Cas clinique sévère plausible
+4871,10,5.125,"hematocrit, hemoglobin, red_blood_cells, monocytes",0,1,Cas clinique sévère plausible
+4873,1,3.029,red_blood_cells,0,0,Profil atypique modéré (à surveiller)
+4875,1,4.606,creatinine,0,0,Profil atypique modéré (à surveiller)
+4893,5,5.68,"mean_corpuscular_hemoglobin_concentration_mchc, mean_corpuscular_volume_mcv, pco2_venous_blood_gas_analysis, total_co2_venous_blood_gas_analysis",0,3,Cas clinique sévère plausible
+4899,1,3.378,monocytes,1,3,Cas clinique sévère plausible
+4906,6,7.822,"hematocrit, hemoglobin, red_blood_cells, proteina_c_reativa_mg_dl",0,2,Cas clinique sévère plausible
+4922,1,3.545,leukocytes,0,1,Profil atypique modéré (à surveiller)
+4926,7,4.473,"hematocrit, hemoglobin, mean_corpuscular_hemoglobin_concentration_mchc, eosinophils",0,3,Cas clinique sévère plausible
+4929,1,3.709,red_blood_cell_distribution_width_rdw,0,0,Profil atypique modéré (à surveiller)
+4933,1,3.341,mean_corpuscular_hemoglobin_concentration_mchc,0,2,Cas clinique sévère plausible
+4948,1,7.0,urine_ph,0,3,Cas clinique sévère plausible
+4977,6,5.938,"hemoglobin, mean_corpuscular_hemoglobin_concentration_mchc, mean_corpuscular_hemoglobin_mch, mean_corpuscular_volume_mcv",0,0,Cas clinique sévère plausible
+4981,3,3.636,"hematocrit, hemoglobin, red_blood_cells",0,1,Cas clinique sévère plausible
+5002,1,5.0,urine_ph,1,1,Profil atypique modéré (à surveiller)
+5016,1,5.0,urine_ph,1,0,Profil atypique modéré (à surveiller)
+5017,3,5.064,"alanine_transaminase, aspartate_transaminase, rods",1,3,Cas clinique sévère plausible
+5019,1,3.259,alkaline_phosphatase,0,1,Profil atypique modéré (à surveiller)
+5041,2,11.078,"basophils, red_blood_cell_distribution_width_rdw",0,1,Profil atypique modéré (à surveiller)
+5054,1,3.167,lymphocytes,0,3,Cas clinique sévère plausible
+5066,1,3.179,rods,0,2,Cas clinique sévère plausible
+5069,1,3.274,proteina_c_reativa_mg_dl,1,0,Profil atypique modéré (à surveiller)
+5093,1,3.883,alkaline_phosphatase,0,2,Cas clinique sévère plausible
+5099,3,3.576,"mean_corpuscular_hemoglobin_mch, mean_corpuscular_volume_mcv, ionized_calcium",0,2,Cas clinique sévère plausible
+5103,1,5.0,urine_ph,1,0,Profil atypique modéré (à surveiller)
+5115,3,5.102,"mean_corpuscular_hemoglobin_mch, mean_corpuscular_volume_mcv, red_blood_cell_distribution_width_rdw",1,1,Cas clinique sévère plausible
+5144,2,9.532,"platelets, international_normalized_ratio_inr",0,3,Cas clinique sévère plausible
+5161,1,6.5,urine_ph,1,2,Cas clinique sévère plausible
+5169,2,6.0,"leukocytes, urine_ph",1,3,Cas clinique sévère plausible
+5173,4,3.775,"platelets, mean_corpuscular_hemoglobin_mch, mean_corpuscular_volume_mcv, po2_venous_blood_gas_analysis",0,3,Cas clinique sévère plausible
+5196,1,3.087,proteina_c_reativa_mg_dl,1,3,Cas clinique sévère plausible
+5201,1,5.0,urine_ph,1,1,Profil atypique modéré (à surveiller)
+5204,1,3.64,monocytes,1,0,Profil atypique modéré (à surveiller)
+5208,1,5.0,urine_ph,1,1,Profil atypique modéré (à surveiller)
+5210,1,5.5,urine_ph,1,1,Profil atypique modéré (à surveiller)
+5214,5,5.829,"leukocytes, red_blood_cell_distribution_width_rdw, serum_glucose, total_bilirubin",0,3,Cas clinique sévère plausible
+5224,1,5.81,creatine_phosphokinase_cpk,0,0,Profil atypique modéré (à surveiller)
+5251,5,4.773,"platelets, lymphocytes, potassium, base_excess_venous_blood_gas_analysis",0,3,Cas clinique sévère plausible
+5257,3,4.971,"leukocytes, proteina_c_reativa_mg_dl, ph_venous_blood_gas_analysis",0,3,Cas clinique sévère plausible
+5258,4,5.519,"mean_corpuscular_hemoglobin_concentration_mchc, mean_corpuscular_hemoglobin_mch, mean_corpuscular_volume_mcv, red_blood_cell_distribution_width_rdw",1,0,Cas clinique sévère plausible
+5259,1,6.999,aspartate_transaminase,1,0,Anomalie isolée à vérifier (artefact/saisie)
+5285,7,6.5,"hematocrit, hemoglobin, red_blood_cells, red_blood_cell_distribution_width_rdw",0,1,Cas clinique sévère plausible
+5511,1,3.276,platelets,0,3,Cas clinique sévère plausible
+5583,1,3.218,lymphocytes,0,0,Profil atypique modéré (à surveiller)
+5584,1,3.077,relationship_patient_normal,0,0,Profil atypique modéré (à surveiller)
+5602,4,7.931,"proteina_c_reativa_mg_dl, sodium, alanine_transaminase, aspartate_transaminase",0,0,Cas clinique sévère plausible
+5614,1,5.734,proteina_c_reativa_mg_dl,0,0,Profil atypique modéré (à surveiller)
+5618,3,5.5,"hematocrit, red_blood_cells, urine_ph",0,0,Cas clinique sévère plausible
+5634,1,7.0,urine_ph,1,0,Anomalie isolée à vérifier (artefact/saisie)
+5642,1,5.0,urine_ph,0,0,Profil atypique modéré (à surveiller)
