@@ -1,0 +1,3 @@
+Mode,ROC_AUC,PR_AUC,Rappel_seuil_0.5
+Avec outliers (n=603),0.8449,0.4505,0.7831
+Sans |z|>4 (n=577),0.8596,0.4766,0.7778
